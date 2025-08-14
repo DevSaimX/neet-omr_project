@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OMR Result</title>
+</head>
+<body>
+    <h1>OMR Result</h1>
+    <h2>Detected Answers:</h2>
+    <p>{{ detected_answers }}</p>
+    <h2>Score:</h2>
+    <ul>
+        <li>Total Questions: {{ score.total_questions }}</li>
+        <li>Correct: {{ score.correct }}</li>
+        <li>Wrong: {{ score.wrong }}</li>
+        <li>Unattempted: {{ score.unattempted }}</li>
+        <li>Score: {{ score.score }}</li>
+        <li>Percentage: {{ score.percentage }}%</li>
+    </ul>
+    <h2>Visualization:</h2>
+    <img src="{{ vis_path }}" alt="OMR Visualization" style="max-width:90%; border:2px solid #000;">
+    <br><br>
+    <a href="/">Go Back</a>
+</body>
+</html>

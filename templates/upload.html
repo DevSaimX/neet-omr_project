@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OMR Sheet Uploader</title>
+</head>
+<body>
+    <h1>Upload OMR Sheet</h1>
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+    <form action="/process" method="post" enctype="multipart/form-data">
+        <label>OMR Image:</label>
+        <input type="file" name="file" accept="image/*" required><br><br>
+        <label>Answer Key:</label>
+        <input type="text" name="answer_key_text" placeholder="A B C D A ..." required><br><br>
+        <input type="submit" value="Process OMR">
+    </form>
+</body>
+</html>
